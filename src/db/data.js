@@ -6,7 +6,7 @@ export const roomData = [
     id: 1,
     name: 'Superior Room',
     description:
-      'Lorem ipsum dolor sit amet consectetur adipisicing elit.Ea placeat eos sed voluptas unde veniam eligendi a. Quaerat molestiae hic omnis temporibus quos consequuntur nam voluptatum ea accusamus, corrupti nostrum eum placeat quibusdam quis beatae quae labore earum architecto aliquid debitis.',
+      ' Spacious Superior Room with elegant interiors, Perfect for guests.',
     facilities: [
       { name: 'Wifi', icon: FaWifi },
       { name: 'Coffee', icon: FaCoffee },
@@ -27,7 +27,7 @@ export const roomData = [
     id: 2,
     name: 'Signature Room',
     description:
-      'Lorem ipsum dolor sit amet consectetur adipisicing elit.Ea placeat eos sed voluptas unde veniam eligendi a. Quaerat molestiae hic omnis temporibus quos consequuntur nam voluptatum ea accusamus, corrupti nostrum eum placeat quibusdam quis beatae quae labore earum architecto aliquid debitis.',
+      'Elegent signature Room Featuring modern design and Extra space for Added Comfort.',
     facilities: [
       { name: 'Wifi', icon: FaWifi },
       { name: 'Coffee', icon: FaCoffee },
@@ -48,7 +48,7 @@ export const roomData = [
     id: 3,
     name: 'Deluxe Room',
     description:
-      'Lorem ipsum dolor sit amet consectetur adipisicing elit.Ea placeat eos sed voluptas unde veniam eligendi a. Quaerat molestiae hic omnis temporibus quos consequuntur nam voluptatum ea accusamus, corrupti nostrum eum placeat quibusdam quis beatae quae labore earum architecto aliquid debitis.',
+      'Deluxe Room With Premium furnishings , ideal for business or leisure Stays.',
     facilities: [
       { name: 'Wifi', icon: FaWifi },
       { name: 'Coffee', icon: FaCoffee },
@@ -69,7 +69,7 @@ export const roomData = [
     id: 4,
     name: 'Luxury Room',
     description:
-      'Lorem ipsum dolor sit amet consectetur adipisicing elit.Ea placeat eos sed voluptas unde veniam eligendi a. Quaerat molestiae hic omnis temporibus quos consequuntur nam voluptatum ea accusamus, corrupti nostrum eum placeat quibusdam quis beatae quae labore earum architecto aliquid debitis.',
+      'Luxury Room Comfortable for Family  with multiple beds and cozy ambiance for everyone.',
     facilities: [
       { name: 'Wifi', icon: FaWifi },
       { name: 'Coffee', icon: FaCoffee },
@@ -88,9 +88,9 @@ export const roomData = [
   },
   {
     id: 5,
-    name: 'Luxury Suite Room',
+    name: 'Presidential Suite Room',
     description:
-      'Lorem ipsum dolor sit amet consectetur adipisicing elit.Ea placeat eos sed voluptas unde veniam eligendi a. Quaerat molestiae hic omnis temporibus quos consequuntur nam voluptatum ea accusamus, corrupti nostrum eum placeat quibusdam quis beatae quae labore earum architecto aliquid debitis.',
+      'Lavish Presidential Suite offering a grand living space with stylish interiors.',
     facilities: [
       { name: 'Wifi', icon: FaWifi },
       { name: 'Coffee', icon: FaCoffee },
@@ -109,9 +109,9 @@ export const roomData = [
   },
   {
     id: 6,
-    name: 'Deluxe Room',
+    name: 'Executive  Room',
     description:
-      'Lorem ipsum dolor sit amet consectetur adipisicing elit.Ea placeat eos sed voluptas unde veniam eligendi a. Quaerat molestiae hic omnis temporibus quos consequuntur nam voluptatum ea accusamus, corrupti nostrum eum placeat quibusdam quis beatae quae labore earum architecto aliquid debitis.',
+      'Exclusive Executive with top-class facilities for a truly royal Stay.',
     facilities: [
       { name: 'Wifi', icon: FaWifi },
       { name: 'Coffee', icon: FaCoffee },
@@ -130,9 +130,9 @@ export const roomData = [
   },
   {
     id: 7,
-    name: 'Luxury Room',
+    name: 'Standard Room',
     description:
-      'Lorem ipsum dolor sit amet consectetur adipisicing elit.Ea placeat eos sed voluptas unde veniam eligendi a. Quaerat molestiae hic omnis temporibus quos consequuntur nam voluptatum ea ccusamus, corrupti nostrum eum placeat quibusdam quis beatae quae labore earum architecto aliquid debitis.',
+      'well-designed Standard Room With all essentials for a simple and relaxing Stay.',
     facilities: [
       { name: 'Wifi', icon: FaWifi },
       { name: 'Coffee', icon: FaCoffee },
@@ -151,9 +151,9 @@ export const roomData = [
   },
   {
     id: 8,
-    name: 'Deluxe Room',
+    name: 'Twin Room',
     description:
-      'Lorem ipsum dolor sit amet consectetur adipisicing elit.Ea placeat eos sed voluptas unde veniam eligendi a. Quaerat molestiae hic omnis temporibus quos consequuntur nam voluptatum ea accusamus, corrupti nostrum eum placeat quibusdam quis beatae quae labore earum architecto aliquid debitis.',
+      'Bright Twin room with Two Separate beds, Perfect for friends or collegues.',
     facilities: [
       { name: 'Wifi', icon: FaWifi },
       { name: 'Coffee', icon: FaCoffee },

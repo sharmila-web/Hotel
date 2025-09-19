@@ -41,7 +41,8 @@ const RoomDetails = () => {
 
             <div className='mt-12'>
               <h3 className='h3 mb-3'></h3>
-              <p className='mb-12'> Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis accusantium sapiente quas quos explicabo, odit nostrum? Reiciendis illum dolor eos dicta. Illum vero at hic nostrum sint et quod porro. </p>
+              <p className='mb-12'>Enjoy a Cozy  
+                Stay in Our Room Perfect for Travelers for a Budjet-friendly Room a luxurious Experience , this room Features a Comfortable Beds and Essential Amenities for a Pleasant Rest, Perfect for Families Seeking a Home-away-from-Home experience . separate living area , And premium finishes for a unforgettable stay!... </p>
 
               {/* icons grid */}
               <div className="grid grid-cols-3 gap-6 mb-12">
@@ -81,7 +82,8 @@ const RoomDetails = () => {
             <div>
               <h3 className='h3'>Hotel Rules</h3>
               <p className='mb-6 text-justify'>
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi dolores iure fugiat eligendi illo est, aperiam quasi distinctio necessitatibus suscipit nemo provident eaque voluptas earum.
+                For a Peaceful Stay , we ask that guests adhere to our check-in/out times and Maintain quiet hours after 10PM. Please refrain from smoking in rooms and do not bring pets to 
+                Preserve the Room's Condition for Future guests...
               </p>
 
               <ul className='flex flex-col gap-y-4'>
